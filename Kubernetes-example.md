@@ -1,4 +1,4 @@
-Imagine you have a Postgres database deployed to kubernetes or being accessible from kubernetes.
+Imagine you have a Postgres database deployed to Kubernetes or being accessible from Kubernetes.
 
 Something like this for demonstration:
 
