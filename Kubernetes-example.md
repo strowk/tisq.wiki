@@ -41,8 +41,6 @@ Then following is an example how you can rollout pod with tisq installed and con
 
 ```bash
 cat << EOF | kubectl create -f -
----
-
 apiVersion: v1
 kind: Pod
 metadata:
@@ -55,8 +53,9 @@ spec:
       emptyDir: {}
   initContainers:
     - image: ghcr.io/strowk/tisq:main-alpine
+      imagePullPolicy: Always
       name: tisq-init
-      command: [ "tisq", "add-server", "host-server", "postgres://postgres:secretpwd@postgres:5432/test" ]
+      command: [ "tisq", "server", "add", "host-server", "postgres://postgres:secretpwd@postgres:5432/test" ]
       volumeMounts:
         - name: tisq-configs
           mountPath: /root/.tisq
