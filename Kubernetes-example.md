@@ -84,3 +84,9 @@ spec:
           mountPath: /root/.tisq
 EOF
 ```
+
+Once this pod started, you can connect to it at any time like this:
+
+```bash
+kubectl exec -ti tisq -- tisq
+```
