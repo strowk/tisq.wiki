@@ -55,7 +55,7 @@ spec:
     - image: ghcr.io/strowk/tisq:main-alpine
       imagePullPolicy: Always
       name: tisq-init
-      command: [ "tisq", "server", "add", "host-server", "postgres://postgres:secretpwd@postgres:5432/test" ]
+      command: [ "tisq", "server", "add", "my-server", "postgres://postgres:secretpwd@postgres:5432/test" ]
       volumeMounts:
         - name: tisq-configs
           mountPath: /root/.tisq
